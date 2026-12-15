@@ -1,0 +1,18 @@
+{
+  "title": "Tu opinión",
+  "subtitle": "Ayúdanos a mejorar esta app. Es anónimo y no lleva más de un minuto.",
+  "q1": { "label": "¿Quién eres?", "options": { "family": "Familiar", "patient": "Paciente", "professional": "Profesional", "other": "Otro" } },
+  "q2": { "label": "¿Te ha resultado útil la app?", "low": "Nada útil", "high": "Muy útil", "star": "{{count}} de 5" },
+  "q3": { "label": "¿Se entiende bien lo que explica?", "options": { "yes": "Sí", "partly": "A medias", "no": "No" } },
+  "q4": { "label": "¿Qué apartado te ha servido más?", "options": { "conditions": "Patologías", "devices": "Dispositivos", "info": "Información útil", "help": "Cómo ayudar", "safety": "Seguridad del paciente", "other": "Otro" } },
+  "q5": { "label": "¿Qué echas en falta o qué mejorarías?", "optional": "Opcional", "placeholder": "Escribe aquí tu sugerencia", "counter": "{{count}}/500" },
+  "notice": "No escribas nombres ni datos médicos. Este buzón no se lee a diario: si algo te preocupa, habla con el equipo.",
+  "required": "Solo es obligatoria la valoración de 1 a 5.",
+  "send": "Enviar",
+  "sending": "Enviando…",
+  "errorNetwork": "No se ha podido enviar. Comprueba tu conexión e inténtalo de nuevo. Tus respuestas siguen aquí.",
+  "errorServer": "Ha habido un problema al enviar. Inténtalo de nuevo en unos minutos. Tus respuestas siguen aquí.",
+  "thanksTitle": "¡Gracias!",
+  "thanksBody": "Tu opinión nos ayuda a mejorar la app para otras familias.",
+  "card": { "title": "¿Nos ayudas a mejorar?", "body": "Cuéntanos qué te parece la app. Es anónimo.", "cta": "Dar mi opinión" }
+}

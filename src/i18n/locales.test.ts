@@ -57,3 +57,20 @@ test('safety: no invita a recordar la higiene de manos al personal', () => {
     assert.doesNotMatch(text, /recu[eé]rd(a|e)(nos|les)|remind (us|the staff|them)/i);
   }
 });
+
+test('feedback: las opciones coinciden con los valores que admite la base de datos', async () => {
+  const { ROLES, CLARITY, SECTIONS } = await import('../features/feedback/payload.ts');
+  for (const lang of ['es', 'en']) {
+    const fb = load(lang, 'feedback.json');
+    assert.deepEqual(Object.keys(fb.q1.options), [...ROLES]);
+    assert.deepEqual(Object.keys(fb.q3.options), [...CLARITY]);
+    assert.deepEqual(Object.keys(fb.q4.options), [...SECTIONS]);
+  }
+});
+
+test('feedback: el aviso junto al texto libre es el acordado', () => {
+  assert.equal(
+    load('es', 'feedback.json').notice,
+    'No escribas nombres ni datos médicos. Este buzón no se lee a diario: si algo te preocupa, habla con el equipo.'
+  );
+});

@@ -1,0 +1,18 @@
+{
+  "title": "Your feedback",
+  "subtitle": "Help us improve this app. It is anonymous and takes less than a minute.",
+  "q1": { "label": "Who are you?", "options": { "family": "Family member", "patient": "Patient", "professional": "Healthcare professional", "other": "Other" } },
+  "q2": { "label": "Did you find the app useful?", "low": "Not useful", "high": "Very useful", "star": "{{count}} out of 5" },
+  "q3": { "label": "Is what it explains easy to understand?", "options": { "yes": "Yes", "partly": "Partly", "no": "No" } },
+  "q4": { "label": "Which section helped you most?", "options": { "conditions": "Conditions", "devices": "Devices", "info": "Useful information", "help": "How to help", "safety": "Patient safety", "other": "Other" } },
+  "q5": { "label": "What is missing or what would you improve?", "optional": "Optional", "placeholder": "Write your suggestion here", "counter": "{{count}}/500" },
+  "notice": "Do not write names or medical details. This inbox is not read every day: if something worries you, talk to the team.",
+  "required": "Only the 1 to 5 rating is required.",
+  "send": "Send",
+  "sending": "Sending…",
+  "errorNetwork": "It could not be sent. Check your connection and try again. Your answers are still here.",
+  "errorServer": "There was a problem sending it. Try again in a few minutes. Your answers are still here.",
+  "thanksTitle": "Thank you!",
+  "thanksBody": "Your feedback helps us improve the app for other families.",
+  "card": { "title": "Will you help us improve?", "body": "Tell us what you think of the app. It is anonymous.", "cta": "Give my feedback" }
+}

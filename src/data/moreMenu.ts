@@ -66,6 +66,15 @@ export const moreMenuItems: MoreMenuItem[] = [
     descriptionKey: 'more.emotionalDescription',
   },
   {
+    id: 'feedback',
+    route: '/(tabs)/mas/opinion',
+    icon: 'rate-review',
+    color: colors.category.feedback,
+    colorLight: colors.peachLight,
+    titleKey: 'more.feedback',
+    descriptionKey: 'more.feedbackDescription',
+  },
+  {
     id: 'settings',
     route: '/(tabs)/mas/ajustes',
     icon: 'settings',

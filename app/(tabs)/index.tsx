@@ -1,6 +1,6 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import { View, Image, StyleSheet, Pressable } from 'react-native';
-import { useRouter } from 'expo-router';
+import { useRouter, useFocusEffect } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { getLocales } from 'expo-localization';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -9,6 +9,8 @@ import { ScreenContainer } from '@/components/layout/ScreenContainer';
 import { Typography } from '@/components/ui/Typography';
 import { Card } from '@/components/ui/Card';
 import { IconCircle } from '@/components/ui/IconCircle';
+import { FeedbackCard } from '@/components/content/FeedbackCard';
+import { hasSentFeedback } from '@/features/feedback/sentFlag';
 import { useLanguage } from '@/hooks/useLanguage';
 import { colors } from '@/constants/colors';
 import { spacing, borderRadius } from '@/constants/spacing';
@@ -66,6 +68,20 @@ export default function HomeScreen() {
   const { currentLanguage, setLanguage } = useLanguage();
   const [showBanner, setShowBanner] = useState(false);
   const [suggestedLang, setSuggestedLang] = useState<string | null>(null);
+  const [showFeedbackCard, setShowFeedbackCard] = useState(false);
+
+  // Re-checked on focus so the card disappears after sending feedback.
+  useFocusEffect(
+    useCallback(() => {
+      let active = true;
+      hasSentFeedback().then((sent) => {
+        if (active) setShowFeedbackCard(!sent);
+      });
+      return () => {
+        active = false;
+      };
+    }, [])
+  );
 
   useEffect(() => {
     async function checkLanguageSuggestion() {
@@ -226,6 +242,13 @@ export default function HomeScreen() {
         </Typography>
       </View>
 
+      {/* Feedback invitation */}
+      {showFeedbackCard && (
+        <View style={styles.feedbackCard}>
+          <FeedbackCard />
+        </View>
+      )}
+
       {/* Language selector */}
       <View style={styles.langSelector}>
         <MaterialIcons name="translate" size={16} color={colors.textTertiary} />
@@ -331,6 +354,9 @@ const styles = StyleSheet.create({
     borderRadius: borderRadius.md,
     padding: spacing.lg,
     alignItems: 'center',
+  },
+  feedbackCard: {
+    marginTop: spacing.base,
   },
   encouragementIcon: {
     marginBottom: spacing.sm,
