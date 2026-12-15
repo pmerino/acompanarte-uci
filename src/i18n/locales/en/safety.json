@@ -1,0 +1,48 @@
+{
+  "title": "Patient safety",
+  "subtitle": "How you can help us take better care of your loved one",
+  "intro": "Keeping your loved one safe is the ICU team's job. But you know them better than anyone, and that is why your help matters. Here are some simple things you can do. They are not obligations: they are ways to help.",
+  "groups": [
+    {
+      "id": "sabes",
+      "title": "What you know and we don't",
+      "icon": "lightbulb-outline",
+      "items": [
+        "Tell us about their allergies, the medicines they take at home (herbal products too) and their illnesses. Tell us even if you think we already know.",
+        "If they use glasses, hearing aids or dentures, bring them. They help your loved one understand where they are and communicate.",
+        "Nobody knows them like you do. If they seem different, more confused or more restless than last time, tell us."
+      ]
+    },
+    {
+      "id": "box",
+      "title": "What you can do in the room",
+      "icon": "front-hand",
+      "items": [
+        "Wash your hands or use the hand gel when you come in and when you leave.",
+        "If there is an isolation sign on the door, ask before going in. We will tell you if you need a gown, gloves or a mask.",
+        "If you have a fever, a cough, diarrhoea or any infection, it is better not to visit that day.",
+        "Help them get their bearings: tell them what day it is, where they are and who you are. This helps them not to become disoriented.",
+        "Do not give them food, drink or medicines from home without asking first.",
+        "Do not touch the pumps, the monitors or the alarms.",
+        "Do not lower the bed rails or help them get up without asking first."
+      ]
+    },
+    {
+      "id": "avisar",
+      "title": "When to tell us",
+      "icon": "campaign",
+      "items": [
+        "If you see something that worries you, tell the nurse right away: a loose tube or cable, a dressing coming off, blood or an alarm that will not stop. You are not bothering us.",
+        "If you do not understand something or think there is a mistake, ask. We would rather you ask."
+      ]
+    },
+    {
+      "id": "alta",
+      "title": "When leaving the ICU",
+      "icon": "transfer-within-a-station",
+      "items": [
+        "Moving to the ward is a delicate moment. Ask which medicines they are on, what has changed and what to watch out for."
+      ]
+    }
+  ]
+}

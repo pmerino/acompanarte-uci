@@ -13,6 +13,7 @@ import glossary from './locales/es/glossary.json';
 import faq from './locales/es/faq.json';
 import emergency from './locales/es/emergency.json';
 import emotional from './locales/es/emotional.json';
+import safety from './locales/es/safety.json';
 
 import commonEn from './locales/en/common.json';
 import conditionsEn from './locales/en/conditions.json';
@@ -24,6 +25,7 @@ import glossaryEn from './locales/en/glossary.json';
 import faqEn from './locales/en/faq.json';
 import emergencyEn from './locales/en/emergency.json';
 import emotionalEn from './locales/en/emotional.json';
+import safetyEn from './locales/en/safety.json';
 
 const LANGUAGE_KEY = '@acompanarte_language';
 
@@ -39,6 +41,7 @@ const resources = {
     faq,
     emergency,
     emotional,
+    safety,
   },
   en: {
     common: commonEn,
@@ -51,6 +54,7 @@ const resources = {
     faq: faqEn,
     emergency: emergencyEn,
     emotional: emotionalEn,
+    safety: safetyEn,
   },
 };
 
@@ -67,7 +71,7 @@ export async function initI18n() {
     resources,
     lng: language,
     fallbackLng: 'es',
-    ns: ['common', 'conditions', 'devices', 'info', 'help', 'social', 'glossary', 'faq', 'emergency', 'emotional'],
+    ns: ['common', 'conditions', 'devices', 'info', 'help', 'social', 'glossary', 'faq', 'emergency', 'emotional', 'safety'],
     defaultNS: 'common',
     interpolation: {
       escapeValue: false,

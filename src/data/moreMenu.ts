@@ -12,6 +12,15 @@ export const moreMenuItems: MoreMenuItem[] = [
     descriptionKey: 'more.helpDescription',
   },
   {
+    id: 'safety',
+    route: '/(tabs)/mas/seguridad',
+    icon: 'health-and-safety',
+    color: colors.category.safety,
+    colorLight: colors.sageLight,
+    titleKey: 'more.safety',
+    descriptionKey: 'more.safetyDescription',
+  },
+  {
     id: 'social',
     route: '/(tabs)/mas/trabajador-social',
     icon: 'support-agent',
