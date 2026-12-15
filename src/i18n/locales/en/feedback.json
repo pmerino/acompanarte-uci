@@ -14,5 +14,6 @@
   "errorServer": "There was a problem sending it. Try again in a few minutes. Your answers are still here.",
   "thanksTitle": "Thank you!",
   "thanksBody": "Your feedback helps us improve the app for other families.",
+  "thanksHome": "Back to home",
   "card": { "title": "Will you help us improve?", "body": "Tell us what you think of the app. It is anonymous.", "cta": "Give my feedback" }
 }

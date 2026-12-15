@@ -15,7 +15,7 @@ export function FeedbackCard() {
   return (
     <Card
       borderLeftColor={colors.category.feedback}
-      onPress={() => router.push('/(tabs)/mas/opinion' as any)}
+      onPress={() => router.push('/(tabs)/mas/opinion' as any, { withAnchor: true })}
     >
       <Typography variant="bodyMedium">{t('card.title')}</Typography>
       <Typography variant="small" color={colors.textSecondary} style={styles.body}>

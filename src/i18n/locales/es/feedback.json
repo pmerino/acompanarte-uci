@@ -14,5 +14,6 @@
   "errorServer": "Ha habido un problema al enviar. Inténtalo de nuevo en unos minutos. Tus respuestas siguen aquí.",
   "thanksTitle": "¡Gracias!",
   "thanksBody": "Tu opinión nos ayuda a mejorar la app para otras familias.",
+  "thanksHome": "Volver al inicio",
   "card": { "title": "¿Nos ayudas a mejorar?", "body": "Cuéntanos qué te parece la app. Es anónimo.", "cta": "Dar mi opinión" }
 }

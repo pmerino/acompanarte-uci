@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { View, Pressable, TextInput, StyleSheet } from 'react-native';
-import { Stack } from 'expo-router';
+import { Stack, useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import Constants from 'expo-constants';
 import { MaterialIcons } from '@expo/vector-icons';
@@ -81,6 +81,7 @@ function ChoiceGroup<T extends string>({
 
 export default function OpinionScreen() {
   const { t, i18n } = useTranslation('feedback');
+  const router = useRouter();
   const [answers, setAnswers] = useState<FeedbackAnswers>(emptyAnswers);
   const [status, setStatus] = useState<'idle' | 'sending' | 'sent'>('idle');
   const [error, setError] = useState<'network' | 'server' | null>(null);
@@ -115,7 +116,7 @@ export default function OpinionScreen() {
       <>
         <Stack.Screen options={{ title: t('title') }} />
         <ScreenContainer>
-          <View style={styles.thanks}>
+          <View style={styles.thanks} role="status">
             <View style={styles.thanksIcon}>
               <MaterialIcons name="favorite" size={36} color={colors.primary} />
             </View>
@@ -130,6 +131,15 @@ export default function OpinionScreen() {
             >
               {t('thanksBody')}
             </Typography>
+            <Pressable
+              onPress={() => router.navigate('/(tabs)' as any)}
+              style={styles.thanksHome}
+              role="button"
+            >
+              <Typography variant="bodyMedium" color={colors.textInverse}>
+                {t('thanksHome')}
+              </Typography>
+            </Pressable>
           </View>
         </ScreenContainer>
       </>
@@ -382,5 +392,14 @@ const styles = StyleSheet.create({
   },
   thanksBody: {
     marginTop: spacing.sm,
+  },
+  thanksHome: {
+    minHeight: 52,
+    alignSelf: 'stretch',
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginTop: spacing.xl,
+    borderRadius: borderRadius.md,
+    backgroundColor: colors.primaryDark,
   },
 });

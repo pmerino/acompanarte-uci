@@ -192,7 +192,7 @@ export default function HomeScreen() {
         {quickAccessSections.map((section) => (
           <View key={section.key} style={styles.gridItem}>
             <Card
-              onPress={() => router.push(section.route as any)}
+              onPress={() => router.push(section.route as any, { withAnchor: true })}
               style={styles.sectionCard}
             >
               <View style={styles.sectionCardContent}>
