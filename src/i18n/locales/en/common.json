@@ -58,6 +58,8 @@
     "title": "More options",
     "help": "How to help your loved one",
     "helpDescription": "Communication, ICU diaries, self-care",
+    "safety": "Patient safety",
+    "safetyDescription": "How you can help us keep your loved one safe",
     "social": "Social worker",
     "socialDescription": "Hours, appointments and available resources",
     "glossary": "Medical glossary",
@@ -68,6 +70,8 @@
     "emergencyDescription": "Important phone numbers and how to get in touch",
     "emotional": "Emotional support",
     "emotionalDescription": "Resources and strategies to take care of yourself",
+    "feedback": "Your feedback",
+    "feedbackDescription": "Tell us what you think of the app",
     "settings": "Settings",
     "settingsDescription": "Language and preferences"
   },

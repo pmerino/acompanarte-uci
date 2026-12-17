@@ -58,6 +58,8 @@
     "title": "Más opciones",
     "help": "Cómo ayudar a tu familiar",
     "helpDescription": "Comunicación, diarios UCI, autocuidado",
+    "safety": "Seguridad del paciente",
+    "safetyDescription": "Cómo ayudarnos a cuidar mejor de tu familiar",
     "social": "Trabajador/a social",
     "socialDescription": "Horarios, citas y recursos disponibles",
     "glossary": "Glosario médico",
@@ -68,6 +70,8 @@
     "emergencyDescription": "Teléfonos importantes y cómo contactar",
     "emotional": "Apoyo emocional",
     "emotionalDescription": "Recursos y estrategias para cuidarte",
+    "feedback": "Tu opinión",
+    "feedbackDescription": "Dinos qué te parece la app",
     "settings": "Ajustes",
     "settingsDescription": "Idioma y preferencias"
   },

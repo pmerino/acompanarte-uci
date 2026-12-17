@@ -52,6 +52,8 @@ export const colors = {
     emergency: '#E07A5F',    // coral - emergencias
     emotional: '#9B8EC4',    // lavanda - apoyo emocional
     settings: '#8A97A4',     // gris - ajustes
+    safety: '#7BA68C',       // salvia - seguridad del paciente
+    feedback: '#E8A87C',     // melocotón - tu opinión
   },
 
   // Estados

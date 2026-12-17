@@ -1,0 +1,48 @@
+{
+  "title": "Seguridad del paciente",
+  "subtitle": "Cómo puedes ayudarnos a cuidar mejor de tu familiar",
+  "intro": "La seguridad de tu familiar es trabajo del equipo de la UCI. Pero tú le conoces mejor que nadie, y por eso tu ayuda cuenta. Aquí tienes algunas cosas sencillas que puedes hacer. No son obligaciones: son maneras de sumar.",
+  "groups": [
+    {
+      "id": "sabes",
+      "title": "Lo que tú sabes y nosotros no",
+      "icon": "lightbulb-outline",
+      "items": [
+        "Cuéntanos sus alergias, las medicinas que toma en casa (también las de herbolario) y sus enfermedades. Dínoslo aunque creas que ya lo sabemos.",
+        "Si usa gafas, audífonos o dentadura, tráelos. Le ayudan a entender dónde está y a comunicarse.",
+        "Nadie le conoce como tú. Si le notas distinto, más confuso o más inquieto que la última vez, dínoslo."
+      ]
+    },
+    {
+      "id": "box",
+      "title": "Lo que puedes hacer en el box",
+      "icon": "front-hand",
+      "items": [
+        "Lávate las manos o usa el gel al entrar y al salir.",
+        "Si hay un cartel de aislamiento en la puerta, pregunta antes de entrar. Te diremos si necesitas bata, guantes o mascarilla.",
+        "Si tienes fiebre, tos, diarrea o cualquier infección, es mejor que no vengas ese día.",
+        "Ayúdale a situarse: dile qué día es, dónde está y quién eres. Esto ayuda a que no se desoriente.",
+        "No le des comida, bebida ni medicinas de casa sin preguntar antes.",
+        "No toques las bombas, los monitores ni las alarmas.",
+        "No bajes las barandillas de la cama ni le ayudes a levantarse sin preguntar antes."
+      ]
+    },
+    {
+      "id": "avisar",
+      "title": "Cuándo avisar",
+      "icon": "campaign",
+      "items": [
+        "Si ves algo que te preocupa, avisa a la enfermera en ese momento: un tubo o un cable suelto, un apósito despegado, sangre o una alarma que no para. No molestas.",
+        "Si no entiendes algo o crees que hay un error, pregunta. Preferimos que preguntes."
+      ]
+    },
+    {
+      "id": "alta",
+      "title": "Al salir de la UCI",
+      "icon": "transfer-within-a-station",
+      "items": [
+        "El paso a planta es un momento delicado. Pregunta qué medicinas lleva, qué ha cambiado y a qué hay que estar atentos."
+      ]
+    }
+  ]
+}

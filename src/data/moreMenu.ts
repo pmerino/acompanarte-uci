@@ -12,6 +12,15 @@ export const moreMenuItems: MoreMenuItem[] = [
     descriptionKey: 'more.helpDescription',
   },
   {
+    id: 'safety',
+    route: '/(tabs)/mas/seguridad',
+    icon: 'health-and-safety',
+    color: colors.category.safety,
+    colorLight: colors.sageLight,
+    titleKey: 'more.safety',
+    descriptionKey: 'more.safetyDescription',
+  },
+  {
     id: 'social',
     route: '/(tabs)/mas/trabajador-social',
     icon: 'support-agent',
@@ -55,6 +64,15 @@ export const moreMenuItems: MoreMenuItem[] = [
     colorLight: colors.lavenderLight,
     titleKey: 'more.emotional',
     descriptionKey: 'more.emotionalDescription',
+  },
+  {
+    id: 'feedback',
+    route: '/(tabs)/mas/opinion',
+    icon: 'rate-review',
+    color: colors.category.feedback,
+    colorLight: colors.peachLight,
+    titleKey: 'more.feedback',
+    descriptionKey: 'more.feedbackDescription',
   },
   {
     id: 'settings',
